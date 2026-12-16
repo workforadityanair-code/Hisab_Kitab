@@ -14,7 +14,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.hisabkitab.hisab_kitab"
+        applicationId = "com.adityanair.hisabwithnair"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
