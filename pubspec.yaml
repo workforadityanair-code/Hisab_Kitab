@@ -1,7 +1,7 @@
 name: hisab_kitab
 description: Shared expense tracker with UPI settlements.
 publish_to: none
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ">=3.13.2 <4.0.0"
